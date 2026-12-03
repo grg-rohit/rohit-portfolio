@@ -2,7 +2,7 @@ import { ArrowRight, Download, ExternalLink } from "lucide-react";
 import { CornerMarks } from "@/components/CornerMarks";
 import { trackSpotlight } from "@/lib/spotlight";
 
-const focusAreas = ["REST APIs", "Payments", "Realtime", "Matching"];
+const focusAreas = ["REST APIs", "Payments", "Distributed Systems", "AWS"];
 
 const skills = [
     "Python",
@@ -13,6 +13,8 @@ const skills = [
     "Celery",
     "Stripe",
     "GraphQL",
+    "AWS EC2",
+    "Amazon S3",
 ]
 
 // Fixed, hand-placed dust particles — deliberately not randomized so layout never shifts on reload
@@ -86,7 +88,7 @@ export const Hero = ()=>{
 
                         {/* Headline */}
                         <h1 className="font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1.08] tracking-tight animate-fade-in animation-delay-100">
-                            <span className="text-foreground">Backend Engineer.</span>
+                            <span className="text-foreground">Backend Developer.</span>
                             <span className="block mt-5 text-xl sm:text-2xl md:text-3xl leading-snug font-normal text-muted-foreground">
                                 I design and build the{" "}
                                 <span className="text-foreground">APIs</span>,{" "}
@@ -98,9 +100,10 @@ export const Hero = ()=>{
 
                         {/* Intro */}
                         <p className="mt-8 max-w-xl text-base sm:text-lg leading-relaxed text-muted-foreground animate-fade-in animation-delay-200">
-                            I'm Rohit Gurung. For the past year at Binaryburst Solution I've shipped
-                            production APIs in Python and FastAPI — the unglamorous parts: schemas,
-                            locks, retries, webhooks and the queries that keep them fast.
+                            I'm Rohit Gurung, a backend developer with 1.5+ years of production
+                            experience building multi-tenant APIs, secure payment integrations and
+                            asynchronous workflows with Python, FastAPI, PostgreSQL and Redis.
+                            My work also spans AWS deployment and distributed video processing.
                         </p>
 
                         {/* CTAs */}

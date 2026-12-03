@@ -3,10 +3,11 @@ import { lazy, Suspense } from "react";
 const BackendAtom = lazy(() => import("@/components/atom/BackendAtom").then((m) => ({ default: m.BackendAtom })));
 
 const STACK = [
-    { group: "core", glyph: "{ }", items: ["Python", "FastAPI", "REST APIs", "GraphQL"] },
+    { group: "core", glyph: "{ }", items: ["Python", "FastAPI", "REST APIs", "GraphQL", "System Design", "Distributed Systems", "Multi-Tenant Architecture"] },
     { group: "data", glyph: "▤", items: ["PostgreSQL", "SQLAlchemy", "Alembic", "Redis", "MongoDB"] },
-    { group: "auth & payments", glyph: "◈", items: ["JWT", "OAuth2", "RBAC", "Stripe"] },
-    { group: "infra", glyph: "▣", items: ["Docker", "Celery", "SSE", "Nginx", "GitHub", "Bitbucket"] },
+    { group: "auth & payments", glyph: "◈", items: ["JWT", "OAuth2", "RBAC", "Google/Apple Sign-In", "Stripe", "Webhooks", "App Store Server Notifications", "Google Maps APIs"] },
+    { group: "infra", glyph: "▣", items: ["AWS EC2", "Amazon S3", "Docker", "Docker Compose", "Celery", "SSE", "Nginx", "Git", "GitHub", "Bitbucket"] },
+    { group: "applied AI & tooling", glyph: "AI", items: ["C#", ".NET", "Avalonia", "SQLite", "Ollama", "RAG", "Embeddings", "FAISS", "sqlite-vec"] },
 ];
 
 export const Stack = ()=>{
@@ -18,8 +19,8 @@ export const Stack = ()=>{
                         Stack
                     </h2>
                     <p className="mt-4 text-sm sm:text-base leading-relaxed text-muted-foreground">
-                        Tools I reach for daily — picked for what they solve, not for how they
-                        look on a CV. The backend set, orbiting, on the right.
+                        Tools from my production work and research projects — picked for what they solve, not for how they
+                        look on a CV. Applied AI and developer tooling reflect project experience.
                     </p>
                 </div>
 

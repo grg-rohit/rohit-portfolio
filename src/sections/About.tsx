@@ -2,9 +2,9 @@ import { Tag } from "@/components/Tag";
 import { GraduationCap, Languages } from "lucide-react";
 
 const stats = [
-    { value: "1+", label: "Years Experience" },
-    { value: "80%", label: "PicknCare Backend Built" },
-    { value: "50+", label: "REST & GraphQL APIs Shipped" },
+    { value: "1.5+", label: "Years Experience" },
+    { value: "25+", label: "PicknCare REST APIs" },
+    { value: "50+", label: "REST APIs Delivered" },
     { value: "3", label: "Production Platforms" },
 ];
 
@@ -13,8 +13,9 @@ const strengths = [
     "Problem Solving",
     "API / System Design",
     "End-to-End Development",
-    "Fast Learning",
+    "Distributed Systems",
     "Cross-Team Collaboration",
+    "AWS Deployment",
 ];
 
 export const About = ()=>{
@@ -42,10 +43,12 @@ export const About = ()=>{
                             Most of my work sits behind a booking screen, a checkout, or a matching
                             request — PicknCare, REOS and Rovers Nepal. The job is the same
                             everywhere: make it correct, make it fast, and make sure it stays that
-                            way after ten more features ship.
+                            way after ten more features ship. Beyond client work, I build distributed
+                            video processing systems on AWS and applied AI developer tools,
+                            including CodeAnalyzer for repository retrieval evaluation.
                         </p>
                         <p className="text-sm font-medium text-foreground">
-                            1+ years · Binaryburst Solution · Kathmandu, Nepal
+                            1.5+ years · Binaryburst Solution · Kathmandu, Nepal
                         </p>
                     </div>
                 </div>
@@ -82,7 +85,7 @@ export const About = ()=>{
                             <div>
                                 <p className="font-medium text-foreground">B.Sc. CSIT</p>
                                 <p className="text-sm text-muted-foreground">
-                                    Asian College of Higher Studies, IOST, Tribhuvan University
+                                    Asian College of Higher Studies, IOST, Tribhuvan University, Lalitpur
                                 </p>
                                 <p className="text-xs text-muted-foreground mt-1">2020 – 2025</p>
                             </div>
